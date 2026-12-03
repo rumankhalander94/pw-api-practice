@@ -1,0 +1,7 @@
+class BaseClient {
+  constructor(request) {
+    this.request = request;
+  }
+}
+
+module.exports = { BaseClient };

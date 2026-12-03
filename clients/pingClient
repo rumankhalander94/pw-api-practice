@@ -1,0 +1,9 @@
+const { BaseClient } = require('./baseClient');
+
+class PingClient extends BaseClient {
+  ping() {
+    return this.request.get('/ping');
+  }
+}
+
+module.exports = { PingClient };
