@@ -4,7 +4,7 @@ const bookingSchema = {
   properties: {
     firstname: { type: 'string', minLength: 1 },
     lastname: { type: 'string', minLength: 1 },
-    totalprice: { type: 'number' },
+    totalprice: { type: 'string' },
     depositpaid: { type: 'boolean' },
     bookingdates: {
       type: 'object',
