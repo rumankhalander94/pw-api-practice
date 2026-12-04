@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
-  workflow_dispatch:        # lets you run it manually from the Actions tab
+  workflow_dispatch:
 
 jobs:
   api-tests:
@@ -31,7 +31,7 @@ jobs:
           TEST_ENV: demo
 
       - name: Upload HTML report
-        if: always()          # upload even when tests fail
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: playwright-report
