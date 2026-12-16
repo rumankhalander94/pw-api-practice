@@ -13,7 +13,11 @@ module.exports = defineConfig({
   expect: { timeout: 5_000 },
   fullyParallel: true,
   retries: process.env.CI ? 1 : 0,
-  reporter: [['list'], ['html', { open: 'never' }]],
+reporter: [
+  ['list'],
+  ['html', { open: 'never' }],
+  ['junit', { outputFile: 'results/junit.xml' }],
+],
   use: {
     baseURL: process.env.BASE_URL || 'https://restful-booker.herokuapp.com',
     extraHTTPHeaders: {
